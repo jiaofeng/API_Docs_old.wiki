@@ -1,29 +1,29 @@
-    <h4 id="con_2">Candlestick API</h4>
-    <h5>Data File:</h5>
-    <p>
-        [BTC] http://api.huobi.com/staticmarket/ticker_btc_json.js <br>
-        [LTC] http://api.huobi.com/staticmarket/ticker_ltc_json.js
-    </p>
-    <h5>Data Format:</h5>
-    {"ticker":{"high":86.48,"low":79.75,"last":83.9,"vol":2239560.1752883,"buy":83.88,"sell":83.9}}
+<h4 id="con_2">Candlestick API</h4>
+<h5>Data File:</h5>
+<p>
+    [BTC] http://api.huobi.com/staticmarket/ticker_btc_json.js <br>
+    [LTC] http://api.huobi.com/staticmarket/ticker_ltc_json.js
+</p>
+<h5>Data Format:</h5>
+{"ticker":{"high":86.48,"low":79.75,"last":83.9,"vol":2239560.1752883,"buy":83.88,"sell":83.9}}
 
-    <h4 id="con_0">深度数据接口（json格式）</h4>
-    <h5>数据文件</h5>
-    <p>
-        [BTC] http://api.huobi.com/staticmarket/depth_btc_json.js <br>
-        [LTC] http://api.huobi.com/staticmarket/depth_ltc_json.js <br>
-    </p>
-    <p>
-        指定深度数据条数（1-150条） <br>
-        [BTC] http://api.huobi.com/staticmarket/depth_btc_X.js <br>
-        [LTC] http://api.huobi.com/staticmarket/depth_ltc_X.js <br>
-        X表示返回多少条深度数据，可取值 1-150
-    </p>
-    <h5>数据格式</h5>
-    {"asks":[[90.8,0.5],...],"bids":[[86.06,79.243],...]]<br>
-    卖:价格:累积量,...    买:价格:累积量...
+<h4 id="con_0">深度数据接口（json格式）</h4>
+<h5>数据文件</h5>
+<p>
+    [BTC] http://api.huobi.com/staticmarket/depth_btc_json.js <br>
+    [LTC] http://api.huobi.com/staticmarket/depth_ltc_json.js <br>
+</p>
+<p>
+    指定深度数据条数（1-150条） <br>
+    [BTC] http://api.huobi.com/staticmarket/depth_btc_X.js <br>
+    [LTC] http://api.huobi.com/staticmarket/depth_ltc_X.js <br>
+    X表示返回多少条深度数据，可取值 1-150
+</p>
+<h5>数据格式</h5>
+{"asks":[[90.8,0.5],...],"bids":[[86.06,79.243],...]]<br>
+卖:价格:累积量,...    买:价格:累积量...
 
-    <h4 id="con_1">Interval</h4>
+<h4 id="con_1">Interval</h4>
 <h5>Data File:</h5>
 <p>
     [BTC] http://api.huobi.com/staticmarket/btc_kline_[period]_json.js <br>
