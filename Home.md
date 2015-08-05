@@ -1,4 +1,4 @@
-Trade API
+[Trade API](Trade API)
 
 Public API
 
